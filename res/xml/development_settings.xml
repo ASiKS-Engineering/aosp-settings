@@ -138,6 +138,37 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="raspberry_pi_config"
+        android:title="@string/raspberry_pi_config_title"
+        android:order="199"
+        settings:controller="com.android.settings.development.RaspberryPiStatusPreferenceController">
+
+        <Preference
+            android:key="raspberry_pi_fan"
+            android:title="@string/raspberry_pi_fan_title"
+            android:selectable="false"
+            settings:controller="com.android.settings.development.RaspberryPiStatusPreferenceController"/>
+
+        <Preference
+            android:key="raspberry_pi_cpu_temperature"
+            android:title="@string/raspberry_pi_cpu_temperature_title"
+            android:selectable="false"
+            settings:controller="com.android.settings.development.RaspberryPiStatusPreferenceController"/>
+
+        <Preference
+            android:key="raspberry_pi_cpu"
+            android:title="@string/raspberry_pi_cpu_title"
+            android:selectable="false"
+            settings:controller="com.android.settings.development.RaspberryPiStatusPreferenceController"/>
+
+        <Preference
+            android:key="raspberry_pi_system"
+            android:title="@string/raspberry_pi_system_title"
+            android:selectable="false"
+            settings:controller="com.android.settings.development.RaspberryPiStatusPreferenceController"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="debug_debugging_category"
         android:title="@string/debug_debugging_category"
         android:order="200">

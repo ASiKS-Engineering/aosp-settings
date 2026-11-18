@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="raspberry_pi_config_title">Raspberry Pi Config</string>
+    <string name="raspberry_pi_fan_title">Fan speed</string>
+    <string name="raspberry_pi_fan_summary">%1$d rpm</string>
+    <string name="raspberry_pi_cpu_title">CPU clock and performance</string>
+    <string name="raspberry_pi_cpu_summary">%1$.0f MHz · %2$s</string>
+    <string name="raspberry_pi_cpu_temperature_title">CPU temperature</string>
+    <string name="raspberry_pi_cpu_temperature_summary">%1$.1f °C</string>
+    <string name="raspberry_pi_system_title">System status</string>
+    <string name="raspberry_pi_system_summary">%1$s · Android %2$s · Uptime %3$s</string>
+    <string name="raspberry_pi_status_unavailable">Unavailable</string>
+</resources>
